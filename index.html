@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Review App</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="app-wrapper">
+        <div class="review-card">
+            <div class="quote-icon">“</div>
+
+            <div class="image-wrapper">
+                <img src="https://i.pravatar.cc/150?u=1" id="person-img" alt="profile">
+            </div>
+
+            <div class="content">
+                <h3 id="author">Loading...</h3>
+                <span id="job">Profession</span>
+                <p id="info">Please wait while the reviews load.</p>
+            </div>
+
+            <div class="nav-controls">
+                <button class="btn prev-btn" aria-label="Previous Review">❮</button>
+                <div class="dots-container" id="dots"></div>
+                <button class="btn next-btn" aria-label="Next Review">❯</button>
+            </div>
+
+            <button class="shuffle-btn">Random</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
